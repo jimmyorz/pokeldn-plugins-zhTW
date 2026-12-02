@@ -1691,6 +1691,7 @@
 
 # pokeldn 0.54.0：交換返還、初訓家狀態與遭遇版本名稱
 "Trade again on the console: offer any Pokemon, and the one you just sent comes back." = "請在主機上再次交換，提供任意一隻寶可夢，即可換回剛才送出的寶可夢。"
+"was rolled again for you: its encounter ties its PID to its IVs and trainer, so those changed" = "已依新的初訓家重新產生：此遭遇的 PID 與個體值及初訓家資料相連，因此一併變更"
 "is no longer shiny: its encounter fixes its PID, and the PID is shiny only for its first trainer" = "不再是異色：此遭遇的 PID 固定，只有搭配原本初訓家的 ID 時才會呈現異色"
 "is shiny for you: its encounter fixes its PID" = "變為異色：此遭遇的 PID 固定"
 "kept its own PID: this event Pokemon is legal only with it" = "保留原本的 PID：這隻配信寶可夢必須使用該 PID 才算合法"
