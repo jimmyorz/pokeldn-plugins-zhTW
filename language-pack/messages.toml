@@ -1732,6 +1732,9 @@
 "Growlithe (Hisui) Gift" = "卡蒂狗（洗翠的樣子）禮物"
 "Zoroark (Hisui) Gift" = "索羅亞克（洗翠的樣子）禮物"
 "Tatsugiri (Stretchy) Gift" = "米立龍（平挺姿勢）禮物"
+"Shiny Xerneas Gift" = "異色哲爾尼亞斯禮物"
+"Spewpa Gift" = "粉蝶蛹禮物"
+"Vivillon (Poké Ball) Gift" = "彩粉蝶（球球花紋）禮物"
 
 "This board talks through a USB-to-serial chip the phone app does not drive (it drives the CP210x only). Use this board with the desktop app." = "這塊開發板透過 USB 轉序列埠晶片通訊，但手機 App 不支援這款晶片（目前僅支援 CP210x）。請改用電腦版 App 連接這塊開發板。"
 "Connect an ESP32-S3, C3 or C6 board by its native USB port, or a classic ESP32 with a CP210x USB chip, to the phone with a data cable (some cables only charge)." = "請使用可傳輸資料的 USB 線，將 ESP32-S3、C3 或 C6 的原生 USB 連接埠，或搭載 CP210x USB 晶片的經典款 ESP32 接上手機（部分線材僅供充電）。"
