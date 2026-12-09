@@ -842,7 +842,6 @@
 "Drop a .pokeplugin file here" = "將 .pokeplugin 檔拖曳至此"
 "Failed" = "失敗"
 "Followed" = "已追蹤"
-"For USB Wi-Fi on Windows, install ldnrs 0.0.3, complete its adapter wizard and keep its daemon running. Its setup replaces the adapter's Wi-Fi driver with WinUSB; restore the original driver in Device Manager to use that adapter for ordinary Wi-Fi again." = "若要在 Windows 使用 USB Wi-Fi，請安裝 ldnrs 0.0.3，完成網卡設定精靈，並保持背景服務執行。設定時會以 WinUSB 取代網卡的 Wi-Fi 驅動程式；如需恢復一般 Wi-Fi 用途，請到「裝置管理員」還原原本的驅動程式。"
 "How to make one" = "如何製作外掛"
 "I know this file does not come from the author of the version I had, and I install it anyway." = "我了解此檔案並非來自先前版本的作者，仍決定安裝。"
 "I understand these risks, and I trust the author of this plugin." = "我了解這些風險，並信任此外掛的作者。"
@@ -852,8 +851,6 @@
 "It can use the network, your board and the sessions you start." = "它可以使用網路、開發板，以及你啟動的連線階段。"
 "It runs as a program on this computer, with your account's access to every file, your prod.keys included." = "它會以程式形式在這台電腦上執行，擁有你帳號存取所有檔案的權限，包括 prod.keys。"
 "Its files are deleted from this computer and its tools leave the Games page. A session it is running keeps going until it ends." = "外掛檔案將從這台電腦刪除，工具也會從「遊戲」頁面移除。正在執行的連線階段會繼續，直到結束。"
-"USB Wi-Fi (Windows, ldnrs)" = "USB Wi-Fi（Windows，ldnrs）"
-"ldnrs setup and download" = "ldnrs 設定與下載"
 "Loaded from POKELDN_PLUGINS: it is on while that variable names it." = "從 POKELDN_PLUGINS 載入：只要該變數仍指定此外掛，就會保持啟用。"
 "Look for changes and updates" = "檢查變更與更新"
 "No longer signed" = "不再具有簽章"
@@ -1791,10 +1788,6 @@
 "Encounters weak to this type" = "遭遇弱點為此屬性的寶可夢"
 "Search by type" = "依屬性搜尋"
 
-"The radio is set to USB Wi-Fi (ldnrs), but its program is not running. With an ESP32 board, pick The board under Plugins, Radio." = "無線通訊裝置已設為 USB Wi-Fi（ldnrs），但背景服務未執行。若使用 ESP32 開發板，請在「外掛」的「無線通訊裝置」中選擇「開發板（預設）」。"
-"A board is plugged in: use it instead." = "已接上開發板，可以改用開發板。"
-"The radio is set to USB Wi-Fi (ldnrs), which is not running" = "無線通訊裝置已設為 USB Wi-Fi（ldnrs），但背景服務未執行"
-"Start the ldnrs daemon after its adapter wizard, or use an ESP32 board." = "請完成網卡設定精靈後啟動 ldnrs 背景服務，或改用 ESP32 開發板。"
 "Use the board" = "改用開發板"
 
 "make offer N of the queue, counted from 1, the receiving save's own during the trade: its original trainer becomes the console's, as PKHeX allows. Repeatable. An offer that cannot take another trainer goes as given (pokeldn.for_receiver)" = "將佇列中第 N 筆要交換的寶可夢（從 1 開始計算）的初訓家設為接收方玩家。只有 PKHeX 判定可行時才會變更；無法更換初訓家時，會照原樣交換。可重複指定（pokeldn.for_receiver）"

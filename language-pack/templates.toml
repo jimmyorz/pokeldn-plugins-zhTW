@@ -86,3 +86,6 @@
 # pokeldn 0.68.0：第三世代配信錯誤
 "PKHeX's GameCube gift table has no species {species}." = "PKHeX 的 GameCube 配信資料中找不到寶可夢種類 {species}。"
 "No Gen 3 event is named {event}." = "找不到名為「{event}」的第三世代配信。"
+
+# pokeldn 0.69.24：配信卡片語言限制
+"card {card} gave it in {termFrom} alone, never to a save in {termTo}" = "{card} 號卡片僅配信給使用{termFrom}的存檔，使用{termTo}的存檔無法領取"
