@@ -897,3 +897,15 @@
 "swsh-lan-raid-join:--save-offered" = "交換完成後，將主機換出的寶可夢 PK8 資料寫入此檔案；第 N 次交換（N > 1）寫入 FILE-N。"
 "swsh-lan:--save-offered" = "交換完成後，將主機換出的寶可夢 PK8 資料寫入此檔案；第 N 次交換（N > 1）寫入 FILE-N。"
 "swsh-raid-join:--save-offered" = "交換完成後，將主機換出的寶可夢 PK8 資料寫入此檔案；第 N 次交換（N > 1）寫入 FILE-N。"
+
+# 火紅葉綠／紅藍綠寶石：通訊紀錄及交換次數
+"frlg-gift:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+"frlg-trade-host:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+"frlg-trade-join:--trades" = "依序執行的交換次數（預設 1 次）。超過 6 次時，會在交換之間將佇列中的候補寶可夢換入本方的 6 個隊伍欄位；完成第 N 次後，模擬主機會取消並離開。"
+"frlg-trade-join:--verbose" = "在重播模式中顯示封包紀錄"
+"frlg-trade-online:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+"rse-gift:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+"rse-trade-host:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+"rse-trade-join:--trades" = "依序執行的交換次數（預設 1 次）。超過 6 次時，會在交換之間將佇列中的候補寶可夢換入本方的 6 個隊伍欄位；完成第 N 次後，模擬主機會取消並離開。"
+"rse-trade-join:--verbose" = "在重播模式中顯示封包紀錄"
+"rse-trade-online:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
