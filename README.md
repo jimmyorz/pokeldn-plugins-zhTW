@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/refs/heads/main/
 
 無須設定來源，直接下載套件即可安裝；後續更新可自行下載新版套件再安裝。
 
-**[下載最新 pokeldn 繁體中文（台灣）語言包](https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/main/packages/pokeldn-zh-TW-1.1.31.pokeplugin)**
+**[下載最新 pokeldn 繁體中文（台灣）語言包](https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/main/packages/pokeldn-zh-TW-1.1.32.pokeplugin)**
 
 下載後，開啟 **Plugins → Add a plugin**，選擇下載的 `.pokeplugin`，依畫面提示完成安裝。
 
@@ -49,15 +49,15 @@ https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/refs/heads/main/
 
 | 項目 | 內容 |
 | --- | --- |
-| 目前翻譯對應版本 | pokeldn **0.70.3** |
-| 語言包版本 | `1.1.31` |
+| 目前翻譯對應版本 | pokeldn **0.71.0** |
+| 語言包版本 | `1.1.32` |
 | 語系 | `zh-TW` |
 | Plugins ID | `community-zh-tw` |
-| Plugins API | `1.13` |
+| Plugins API | `1.14` |
 | Plugins 簽章指紋 | `ZP2X-THRM-26HS-XL2C` |
-| 更新日期 | **2026-12-14** |
+| 更新日期 | **2026-12-16** |
 
-本版需使用 pokeldn **0.57.0 或以上**（支援 Plugins API 1.13）。
+本版需使用 pokeldn **0.71.0 或以上**（支援 Plugins API 1.14）。
 
 此語言包以表列的 pokeldn 版本與 Plugins API 為製作及檢查基準，屬於社群翻譯，非 pokeldn 或寶可夢官方發布。
 

@@ -6,7 +6,7 @@
 
 | 資源 | 數量與用途 |
 | --- | --- |
-| `strings.toml` | 2,045 個介面鍵值，涵蓋英文範本的所有鍵；無缺漏或多餘鍵值 |
+| `strings.toml` | 2,062 個介面鍵值，涵蓋英文範本的所有鍵；無缺漏或多餘鍵值 |
 | `messages.toml` | 1,838 筆原文對照，包含介面原文、神秘禮物預設內容、遊戲強化說明、常見錯誤與遊戲文件側邊欄標題；部分與主字串表重疊 |
 | `help.toml` | 886 個工具與選項的說明，涵蓋常用交換、配信、團體戰、集友圈與連線設定 |
 | `terms.toml` | 115 個遊戲名稱、地區及社群術語 |
@@ -46,6 +46,7 @@
 - 含預覽功能在內，上游共列出 2,989 個工具選項說明。`help.toml` 直接收錄其中 886 個；其餘 2,103 個未另設工具專用對照，部分仍可沿用 `messages.toml`，未涵蓋者主要是底層通訊、逆向分析與硬體診斷選項，會顯示英文。
 - 文件側邊欄僅翻譯遊戲主分類及其子頁面標題；其它分類、子頁面標題與文件內文保留上游英文。沒有附上整套使用文件與指南的譯本。
 - AI 助理的設定介面與確認按鈕已翻譯；確認視窗中的個別操作說明及 MCP 工具的說明與回覆直接使用上游內容，仍可能顯示英文。
+- 《劍／盾》依獎勵搜尋頭目時，活動結果附帶的版本名稱 `Sword`／`Shield` 由上游直接顯示，未經語言包替換。
 - 開發板像素畫面的文字直接沿用韌體內容，未經語言包替換，仍會顯示英文；本包翻譯其設定開關與說明。
 - 無線通訊測試的操作說明與開始提示已翻譯；`[radio test]` 結果由上游直接輸出，仍會顯示英文。
 - USB Wi-Fi 網卡的設定介面與狀態提示已翻譯；`ldnd.exe` 的原始輸出、部分底層錯誤原因，以及開發板的 `[esp32]` 無線通訊診斷報告仍會顯示英文。
@@ -65,8 +66,8 @@
 
 ## 翻譯來源
 
-- 原始碼基準：[`Decryptu/pokeldn commit 40063d1e97d5391254a143a047556ec423af6781`](https://github.com/Decryptu/pokeldn/tree/40063d1e97d5391254a143a047556ec423af6781)。
-- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/40063d1e97d5391254a143a047556ec423af6781/docs/plugins.md#language-packs-15)。
+- 原始碼基準：[`Decryptu/pokeldn commit 150cb60d68a46838ef4c4458b475c1135d485481`](https://github.com/Decryptu/pokeldn/tree/150cb60d68a46838ef4c4458b475c1135d485481)。
+- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/150cb60d68a46838ef4c4458b475c1135d485481/docs/plugins.md#language-packs-15)。
 - 英文範本：`pokeldn/app/data/strings.en.toml`。
 - 「藍樂活」「點心大叔」等專有名詞參照[寶可夢官方繁體中文頁面](https://www.pokemon.co.jp/ex/sv_dlc/tc/features/231207_01/)。
 - 「奮鬥等級」參照 [Pokémon HOME 官方繁體中文頁面](https://www.pokemon.co.jp/ex/pokemonhome/tc/titles/legends_arceus/)。
