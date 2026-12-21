@@ -909,3 +909,7 @@
 "rse-trade-join:--trades" = "依序執行的交換次數（預設 1 次）。超過 6 次時，會在交換之間將佇列中的候補寶可夢換入本方的 6 個隊伍欄位；完成第 N 次後，模擬主機會取消並離開。"
 "rse-trade-join:--verbose" = "在重播模式中顯示封包紀錄"
 "rse-trade-online:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
+
+# 火紅葉綠／紅藍綠寶石：Bad Apple!!
+"frlg-gift:--bad-apple" = "在一次神秘禮物連線中，寫入 Bad Apple!! 播放資料並設定媽媽的 RAM 腳本。預設使用內建的 56 KiB 精簡版，也可指定 tools/frlg/bad_apple.py 產生的 .bin 檔；寫入位址為 0x08F40000。"
+"rse-gift:--bad-apple" = "在一次神秘禮物連線中，寫入 Bad Apple!! 播放資料並設定媽媽的 RAM 腳本。預設使用內建的 56 KiB 精簡版，也可指定 tools/frlg/bad_apple.py 產生的 .bin 檔；寫入位址為 0x08F40000。"

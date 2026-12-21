@@ -1,15 +1,15 @@
 {
   "repository": "https://github.com/Decryptu/pokeldn",
-  "commit": "150cb60d68a46838ef4c4458b475c1135d485481",
-  "pokeldn_version": "0.71.0",
+  "commit": "9b8e3d59977745297ce91e499017f3d2eab4765a",
+  "pokeldn_version": "0.72.0",
   "plugin_api": "1.14",
-  "checked_on": "2026-12-16",
-  "upstream_main_at_check": "89d65811b7f7d5cb5e5f7e413af24d6a395fafa5",
+  "checked_on": "2026-12-21",
+  "upstream_main_at_check": "9b8e3d59977745297ce91e499017f3d2eab4765a",
   "english_source_path": "pokeldn/app/data/strings.en.toml",
   "english_git_blob_sha": "fbb27ca6f1db185eefbedc9e9071034702305640",
   "english_sha256": "c00de36f5307cc3d05220c5bd6943292837fdc5d285c2e722a38864a5629dbae",
   "chinese_sha256": "b44368b5b0c4ea44cbf6ed86da858278395c77b769d962471884f4cac842c9a1",
-  "package_version": "1.1.32",
-  "package_sha256": "f8ca9f3946a7c5a5441b03b9a6bb6e81e6e13d6c1c63c0513a279cf66b26d71a",
+  "package_version": "1.1.33",
+  "package_sha256": "327819544e02988e1456bcbcd1561a2d450160a1dfd20c27fd1e942eae690a23",
   "main_strings": 2062
 }
