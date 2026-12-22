@@ -913,3 +913,6 @@
 # 火紅葉綠／紅藍綠寶石：Bad Apple!!
 "frlg-gift:--bad-apple" = "在一次神秘禮物連線中，寫入 Bad Apple!! 播放資料並設定媽媽的 RAM 腳本。預設使用內建的 56 KiB 精簡版，也可指定 tools/frlg/bad_apple.py 產生的 .bin 檔；寫入位址為 0x08F40000。"
 "rse-gift:--bad-apple" = "在一次神秘禮物連線中，寫入 Bad Apple!! 播放資料並設定媽媽的 RAM 腳本。預設使用內建的 56 KiB 精簡版，也可指定 tools/frlg/bad_apple.py 產生的 .bin 檔；寫入位址為 0x08F40000。"
+
+# 火紅葉綠：DOOM
+"frlg-gift:--doom" = "將內建的 DOOM（GBADoom E1M1）寫入遊戲未使用的 ROM 空間，再從神秘禮物預設所指定的位置啟動（docs/frlg_gift.md，DOOM）。"
