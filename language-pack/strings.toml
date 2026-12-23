@@ -2038,6 +2038,8 @@
 "board.wireless_ideaspark19_summary" = "ideaspark ESP32 開發板的無線通訊韌體，會在 1.9 吋螢幕上顯示每次交換與神秘禮物的畫面。"
 "board.wireless_sticks3" = "無線通訊，1.14 吋螢幕與喇叭"
 "board.wireless_sticks3_summary" = "M5Stack StickS3 的無線通訊韌體，會在 1.14 吋螢幕上顯示每次交換與神秘禮物的畫面，並播放音效。"
+"board.wireless_atomecho" = "無線通訊，M5Stack Atom Echo"
+"board.wireless_atomecho_summary" = "M5Stack Atom Echo 的無線通訊韌體。喇叭擴大器維持靜音，不會在 GPIO22 上探測 I2C。"
 "board.wireless_szpi" = "無線通訊，2 吋螢幕與喇叭"
 "board.wireless_szpi_summary" = "LCKFB szpi ESP32-S3 開發板的無線通訊韌體，會在 2 吋螢幕上顯示每次交換與神秘禮物的畫面，並播放音效。"
 "catalog.save_shown" = "保存主機畫面上顯示的寶可夢"
