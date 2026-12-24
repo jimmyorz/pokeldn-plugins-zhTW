@@ -917,6 +917,9 @@
 # 火紅葉綠：DOOM
 "frlg-gift:--doom" = "將內建的 DOOM（GBADoom E1M1）寫入遊戲未使用的 ROM 空間，再從神秘禮物預設所指定的位置啟動（docs/frlg_gift.md，DOOM）。"
 
+# 火紅葉綠：Linux
+"frlg-gift:--linux" = "將搭載 BusyBox 的 Linux 7.4 寫入遊戲未使用的 ROM 空間，再透過房間裡的電腦啟動 Linux（--trigger），取代目前執行的遊戲（docs/frlg_gift.md，Linux）。"
+
 # 火紅葉綠：關都 3D
 "frlg-gift:--kanto3d" = "傳送關都 3D 資料（預設使用內建的 75 KiB 版本，也可指定 .pk3d 檔），並設定媽媽的腳本。提供傾斜視角、第一人稱與空中俯瞰。"
 
