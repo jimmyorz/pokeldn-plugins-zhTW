@@ -6,13 +6,13 @@
 
 | 資源 | 數量與用途 |
 | --- | --- |
-| `strings.toml` | 2,064 個介面鍵值，涵蓋英文範本的所有鍵；無缺漏或多餘鍵值 |
-| `messages.toml` | 1,853 筆原文對照，包含介面原文、神秘禮物預設內容、遊戲強化說明、常見錯誤與遊戲文件側邊欄標題；部分與主字串表重疊 |
-| `help.toml` | 893 個工具與選項的說明，涵蓋常用交換、配信、團體戰、集友圈與連線設定 |
+| `strings.toml` | 2,129 個介面鍵值，涵蓋英文範本的所有鍵；無缺漏或多餘鍵值 |
+| `messages.toml` | 2,033 筆原文對照，包含介面原文、神秘禮物預設內容、遊戲強化說明、常見錯誤與遊戲文件側邊欄標題；部分與主字串表重疊 |
+| `help.toml` | 959 個工具與選項的說明，涵蓋常用交換、配信、團體戰、集友圈與連線設定 |
 | `terms.toml` | 115 個遊戲名稱、地區及社群術語 |
-| `templates.toml` | 80 個動態訊息範本，用於禮物效果、欄位錯誤、檔案操作、開發板訊息與交換提示 |
+| `templates.toml` | 119 個動態訊息範本，用於禮物效果、欄位錯誤、檔案操作、開發板訊息與交換提示 |
 
-英文範本中的 39 個介面鍵值刻意原樣保留，包括 pokeldn 品牌名稱、遊戲縮寫、HP、BP、GTS、GitHub、Discord、純變數排列、指令與可匯入的 Showdown 配置範例。這些並非漏譯。
+英文範本中的 41 個介面鍵值刻意原樣保留，包括 pokeldn 品牌名稱、遊戲縮寫、HP、BP、GTS、GitHub、Discord、純變數排列、指令與可匯入的 Showdown 配置範例。這些並非漏譯。
 
 寶可夢種類、招式、特性、精靈球、獎章、證章與遭遇地點名稱，以及合法性報告，會在程式支援的顯示位置使用 PKHeX 的繁體中文資料；本包以 `zh-TW` 觸發程式既有的 `zh-Hant` 對應。未自行複製整套 PKHeX 名稱資料。
 
@@ -43,7 +43,7 @@
 
 ## 目前仍會出現英文的範圍
 
-- 含預覽功能在內，上游共列出 3,005 個工具選項說明。`help.toml` 直接收錄其中 893 個；其餘 2,112 個未另設工具專用對照，部分仍可沿用 `messages.toml`，未涵蓋者主要是底層通訊、逆向分析與硬體診斷選項，會顯示英文。
+- 含預覽功能在內，上游共列出 3,299 個工具選項說明。`help.toml` 直接收錄其中 959 個；其餘 2,340 個未另設工具專用對照，部分仍可沿用 `messages.toml`，未涵蓋者主要是底層通訊、逆向分析與硬體診斷選項，會顯示英文。
 - 文件側邊欄僅翻譯遊戲主分類及其子頁面標題；其它分類、子頁面標題與文件內文保留上游英文。沒有附上整套使用文件與指南的譯本。
 - AI 助理的設定介面與確認按鈕已翻譯；確認視窗中的個別操作說明及 MCP 工具的說明與回覆直接使用上游內容，仍可能顯示英文。
 - 《劍／盾》依獎勵搜尋頭目時，活動結果附帶的版本名稱 `Sword`／`Shield` 由上游直接顯示，未經語言包替換。
@@ -67,8 +67,8 @@
 
 ## 翻譯來源
 
-- 原始碼基準：[`Decryptu/pokeldn commit 6592112d4673b5c562ac5b0802756f2b31e93861`](https://github.com/Decryptu/pokeldn/tree/6592112d4673b5c562ac5b0802756f2b31e93861)。
-- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/6592112d4673b5c562ac5b0802756f2b31e93861/docs/plugins.md#language-packs-15)。
+- 原始碼基準：[`Decryptu/pokeldn commit 829c0dde1f8fb2201ef39cb9ed81dcebcdae902d`](https://github.com/Decryptu/pokeldn/tree/829c0dde1f8fb2201ef39cb9ed81dcebcdae902d)。
+- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/829c0dde1f8fb2201ef39cb9ed81dcebcdae902d/docs/plugins.md#language-packs-15)。
 - 英文範本：`pokeldn/app/data/strings.en.toml`。
 - 「藍樂活」「點心大叔」等專有名詞參照[寶可夢官方繁體中文頁面](https://www.pokemon.co.jp/ex/sv_dlc/tc/features/231207_01/)。
 - 「奮鬥等級」參照 [Pokémon HOME 官方繁體中文頁面](https://www.pokemon.co.jp/ex/pokemonhome/tc/titles/legends_arceus/)。
