@@ -130,3 +130,10 @@
 "{at} must be an object" = "{at} 必須是物件"
 "{at} has no {name} duration" = "{at} 未設定 {name} 的持續時間"
 "{at}: unknown action {action}" = "{at}：無法辨識動作 {action}"
+
+# pokeldn 0.80.0：外掛與模組檢查
+"Ships {count} script or archive file this check does not read" = "包含 {count} 個本次未檢查的指令碼或封存檔"
+"Ships {count} script or archive files this check does not read" = "包含 {count} 個本次未檢查的指令碼或封存檔"
+"mod.toml is longer than {size} KB." = "mod.toml 大小超過 {size} KB。"
+"plugin.toml: longer than {size} MB" = "plugin.toml：檔案大小超過 {size} MB"
+"tool {tool} needs a .py script, not {script}" = "工具 {tool} 需要 .py 指令碼，不能使用 {script}"

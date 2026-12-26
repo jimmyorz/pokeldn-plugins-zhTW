@@ -827,7 +827,9 @@
 
 # pokeldn 0.57.0：綠寶石存檔、大廳場景與朱紫紀錄集
 "frlg-gift:--save-restore-emerald" = "將綠寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸綠寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
+"frlg-gift:--save-restore-rs" = "將紅寶石或藍寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸紅寶石或藍寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "rse-gift:--save-restore-emerald" = "將綠寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸綠寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
+"rse-gift:--save-restore-rs" = "將紅寶石或藍寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸紅寶石或藍寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "swsh-host:--lair-scene" = "大廳的 LDN 場景 ID；預設掃描並使用主機大廳的場景 ID，找不到時使用 50000（docs/swsh_raid.md）"
 "swsh-online:--lair-scene" = "大廳的 LDN 場景 ID；預設掃描並使用主機大廳的場景 ID，找不到時使用 50000（docs/swsh_raid.md）"
 "swsh-lan-host:--lair-scene" = "大廳的 LDN 場景 ID；預設掃描並使用主機大廳的場景 ID，找不到時使用 50000（docs/swsh_raid.md）"
@@ -957,6 +959,7 @@
 "frlg-mods:--rom-transfer" = "將 .gba ROM 寫入主機上的 ROM 副本，再以軟重置啟動；重新啟動遊戲後便會失效（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "frlg-mods:--save-restore" = "將 .sav 檔寫入主機上最新存檔旁的另一個存檔區，逐區驗證後由遊戲載入並儲存；若未完成，會保留原有存檔。搭配 --version emerald 時，可將火紅或葉綠的存檔寫回正在執行傳輸版綠寶石的主機。"
 "frlg-mods:--save-restore-emerald" = "將綠寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸綠寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
+"frlg-mods:--save-restore-rs" = "將紅寶石或藍寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸紅寶石或藍寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "frlg-mods:--save-to-board" = "將禮物儲存至 ESP32 開發板後結束執行；之後每次開發板通電時，都會自行向每台加入的主機配信，無須電腦"
 "frlg-mods:--trigger" = "設定關閉遊戲前觸發禮物的方式：person（依禮物設定與媽媽或配送員對話）、pc（房間裡的電腦）、console（房間裡的遊戲機）或 tv（樓下的電視）。--linux 預設為 pc，--doom 為 console，--mod 依模組設定，其餘為 person（docs/frlg_gift.md）。"
 "frlg-mods:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"
@@ -985,6 +988,7 @@
 "frlg-save:--rom-transfer" = "將 .gba ROM 寫入主機上的 ROM 副本，再以軟重置啟動；重新啟動遊戲後便會失效（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "frlg-save:--save-restore" = "將 .sav 檔寫入主機上最新存檔旁的另一個存檔區，逐區驗證後由遊戲載入並儲存；若未完成，會保留原有存檔。搭配 --version emerald 時，可將火紅或葉綠的存檔寫回正在執行傳輸版綠寶石的主機。"
 "frlg-save:--save-restore-emerald" = "將綠寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸綠寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
+"frlg-save:--save-restore-rs" = "將紅寶石或藍寶石的 .sav 檔案寫入主機最新存檔旁的另一個存檔區，供之後傳輸紅寶石或藍寶石 ROM 使用，寫入後即停止；目前執行的遊戲會保留自己的存檔（docs/rse_switch_build.md，Delivery without Atmosphere）"
 "frlg-save:--save-to-board" = "將禮物儲存至 ESP32 開發板後結束執行；之後每次開發板通電時，都會自行向每台加入的主機配信，無須電腦"
 "frlg-save:--trigger" = "設定關閉遊戲前觸發禮物的方式：person（依禮物設定與媽媽或配送員對話）、pc（房間裡的電腦）、console（房間裡的遊戲機）或 tv（樓下的電視）。--linux 預設為 pc，--doom 為 console，--mod 依模組設定，其餘為 person（docs/frlg_gift.md）。"
 "frlg-save:--verbose" = "使用模擬器通訊（--over-ip）時顯示封包紀錄"

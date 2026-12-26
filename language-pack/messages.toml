@@ -2030,6 +2030,16 @@
 "The mod does not fit there." = "該位置的空間不足以容納此模組。"
 "There is no room left for another mod. Close the game and open it again to take them all out." = "沒有空間可再加入模組。請關閉並重新開啟遊戲，以移除所有模組。"
 
+# pokeldn 0.80.0：外掛與模組檢查
+"id takes 2 to 40 lowercase letters, digits and dashes, and is not a Windows device name." = "模組 ID 長度須為 2-40 個字元，僅限小寫英文字母、數字和連接號，且不可使用 Windows 保留的裝置名稱。"
+"plugin.toml needs an id of lowercase letters, digits, dots, dashes or underscores, which does not end in a dot and is not a Windows device name." = "plugin.toml 中的 Plugins ID 僅限小寫英文字母、數字、句點、連接號和底線，不可用句點結尾，也不可使用 Windows 保留的裝置名稱。"
+"Decrypt's plugins are all signed with one key, and this file is not. Someone else may have put it there. Nothing was installed." = "Decrypt 的外掛都使用同一把金鑰簽章，但此檔案並非由該金鑰簽署。檔案可能由他人放入，未安裝任何內容。"
+"Reaches into pokeldn's guardrails" = "存取 pokeldn 的防護機制"
+"Names a place where passwords or sign-ins are kept" = "程式碼中提及儲存密碼或登入資訊的位置"
+"Names a place that starts programs with your computer" = "程式碼中提及可讓程式隨電腦開機自動執行的位置"
+"Its code seems to write to the save memory itself. It could destroy a save." = "此模組的程式碼似乎會直接寫入存檔所在的記憶體，可能導致存檔損毀。"
+"the save has no whole copy of a Ruby or Sapphire game in it" = "此存檔不含完整的紅寶石或藍寶石存檔資料"
+
 # 文件側邊欄－遊戲標題與子頁面
 "FireRed and LeafGreen" = "火紅／葉綠"
 "The link protocol" = "連線通訊協定"
