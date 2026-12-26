@@ -7,7 +7,7 @@
 | 資源 | 數量與用途 |
 | --- | --- |
 | `strings.toml` | 2,132 個介面鍵值，涵蓋英文範本的所有鍵；無缺漏或多餘鍵值 |
-| `messages.toml` | 2,041 筆原文對照，包含介面原文、神秘禮物預設內容、遊戲強化說明、常見錯誤與遊戲文件側邊欄標題；部分與主字串表重疊 |
+| `messages.toml` | 2,050 筆原文對照，包含介面原文、神秘禮物預設內容、遊戲強化說明、常見錯誤與遊戲文件側邊欄標題；部分與主字串表重疊 |
 | `help.toml` | 963 個工具與選項的說明，涵蓋常用交換、配信、團體戰、集友圈與連線設定 |
 | `terms.toml` | 115 個遊戲名稱、地區及社群術語 |
 | `templates.toml` | 124 個動態訊息範本，用於禮物效果、欄位錯誤、檔案操作、開發板訊息與交換提示 |
@@ -67,8 +67,8 @@
 
 ## 翻譯來源
 
-- 原始碼基準：[`Decryptu/pokeldn commit 6f7a99f2e1948a764687fc362bcf324948312ffd`](https://github.com/Decryptu/pokeldn/tree/6f7a99f2e1948a764687fc362bcf324948312ffd)。
-- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/6f7a99f2e1948a764687fc362bcf324948312ffd/docs/plugins.md#language-packs-15)。
+- 原始碼基準：[`Decryptu/pokeldn commit 8ef8d700997966de4f340d2c3a1d4ec2986208fb`](https://github.com/Decryptu/pokeldn/tree/8ef8d700997966de4f340d2c3a1d4ec2986208fb)。
+- 格式依據：[Language packs](https://github.com/Decryptu/pokeldn/blob/8ef8d700997966de4f340d2c3a1d4ec2986208fb/docs/plugins.md#language-packs-15)。
 - 英文範本：`pokeldn/app/data/strings.en.toml`。
 - 「藍樂活」「點心大叔」等專有名詞參照[寶可夢官方繁體中文頁面](https://www.pokemon.co.jp/ex/sv_dlc/tc/features/231207_01/)。
 - 「奮鬥等級」參照 [Pokémon HOME 官方繁體中文頁面](https://www.pokemon.co.jp/ex/pokemonhome/tc/titles/legends_arceus/)。

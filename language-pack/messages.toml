@@ -2040,6 +2040,17 @@
 "Its code seems to write to the save memory itself. It could destroy a save." = "此模組的程式碼似乎會直接寫入存檔所在的記憶體，可能導致存檔損毀。"
 "the save has no whole copy of a Ruby or Sapphire game in it" = "此存檔不含完整的紅寶石或藍寶石存檔資料"
 
+# 火紅葉綠：Survivors
+"One Pokémon of yours against waves of wild ones" = "派出一隻寶可夢，迎戰一波又一波的野生寶可夢"
+"Hold out for ten minutes while your moves fire by themselves. Choose an upgrade at each level, open the balls and use the shrines you find, evolve your moves and beat the boss of five places. The coins you bring back buy upgrades for good, kept in your save." = "寶可夢會自動使出招式，設法撐過 10 分鐘吧！每次升級時都能選擇一項強化。打開精靈球、利用沿途的祭壇，讓招式進化，擊敗 5 個區域的頭目。帶回來的金幣可用來購買永久強化，強化效果會保存在存檔中。"
+"A or B" = "A 或 B"
+"Dash through your foes" = "衝刺穿過敵群"
+"Pause, your build, give up" = "暫停、查看招式與道具、放棄挑戰"
+"Play again from anywhere" = "隨時隨地再次挑戰"
+"Buttons to press together on the map" = "在地圖上同時按下的按鍵"
+"Items and money for your game" = "在本篇遊戲中獲得道具和零用錢"
+"Some money after a run, and an item for each place you clear" = "每次挑戰結束後可獲得一些零用錢，每通過一個區域還能獲得一個道具"
+
 # 文件側邊欄－遊戲標題與子頁面
 "FireRed and LeafGreen" = "火紅／葉綠"
 "The link protocol" = "連線通訊協定"
