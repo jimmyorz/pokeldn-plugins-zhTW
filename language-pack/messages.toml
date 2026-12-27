@@ -2051,6 +2051,13 @@
 "Items and money for your game" = "在本篇遊戲中獲得道具和零用錢"
 "Some money after a run, and an item for each place you clear" = "每次挑戰結束後可獲得一些零用錢，每通過一個區域還能獲得一個道具"
 
+# 火紅葉綠：模組選項
+"No wild Pokemon" = "不遇野生寶可夢"
+"Nothing attacks while you look around" = "四處探索時不會遭到野生寶可夢襲擊"
+"Nothing attacks while you mine and build" = "採礦與建造時不會遭到野生寶可夢襲擊"
+"Beat or catch the same species again and again to see it shiny more often. L shows the chain" = "連續打倒或捕捉同一種寶可夢，可提高遇見該種異色寶可夢的機率。按 L 查看連鎖次數"
+"Beat or catch the same species again and again to meet it shiny more often. L shows the chain, or R if L opens the PC" = "連續打倒或捕捉同一種寶可夢，可提高遇見該種異色寶可夢的機率。按 L 查看連鎖次數，若 L 已設為開啟電腦，則改按 R"
+
 # 文件側邊欄－遊戲標題與子頁面
 "FireRed and LeafGreen" = "火紅／葉綠"
 "The link protocol" = "連線通訊協定"
