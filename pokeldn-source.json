@@ -6,13 +6,13 @@
     {
       "id": "community-zh-tw",
       "name": "繁體中文（台灣）語言包",
-      "version": "1.1.40",
+      "version": "1.1.41",
       "api": "1.15",
       "description": "台灣繁體中文語言包，採用寶可夢官方譯名與台灣社群慣用語。",
       "author": "jimmyorz",
-      "download": "https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/main/packages/pokeldn-zh-TW-1.1.40.pokeplugin",
-      "sha256": "c8c3632789a05ae7fba9618bcf96f0f2c9f462ed649e8d4ae506b672f24af0e4",
-      "size": 178430,
+      "download": "https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/main/packages/pokeldn-zh-TW-1.1.41.pokeplugin",
+      "sha256": "50504d96fd5f8c2c225aa768ae990be8ac2ac59e40abef2ad7605921c54fd037",
+      "size": 179683,
       "homepage": "https://github.com/jimmyorz/pokeldn-plugins-zhTW",
       "icon": "https://raw.githubusercontent.com/jimmyorz/pokeldn-plugins-zhTW/main/language-pack/icon.png"
     }
