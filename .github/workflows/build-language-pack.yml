@@ -1,0 +1,52 @@
+name: Build Language Pack
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'jimmyorz/pokeldn-plugins-zhTW' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: pokeldn-plugins-zhTW
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --only-binary=:all: pycryptodome==3.23.0
+      - name: Check source and version
+        id: source
+        env:
+          ZHTW_FINGERPRINT: ${{ vars.ZHTW_FINGERPRINT }}
+        run: python scripts/build_language_pack.py prepare >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v6
+        with:
+          repository: Decryptu/pokeldn
+          ref: ${{ steps.source.outputs.commit }}
+          path: upstream
+          persist-credentials: false
+      - name: Pack with the referenced pokeldn revision
+        if: steps.source.outputs.mode == 'build'
+        run: python upstream/scripts/pack_plugin.py stage -o candidate.pokeplugin
+      - name: Check signing key and sign new packages
+        env:
+          ZHTW_FINGERPRINT: ${{ vars.ZHTW_FINGERPRINT }}
+          ZHTW_SIGNING_KEY: ${{ secrets.ZHTW_SIGNING_KEY }}
+        run: python scripts/build_language_pack.py sign
+      - name: Verify with pokeldn and prepare Sources
+        env:
+          ZHTW_FINGERPRINT: ${{ vars.ZHTW_FINGERPRINT }}
+        run: python scripts/verify_language_pack.py
+      - uses: actions/upload-artifact@v6
+        if: steps.source.outputs.mode == 'build'
+        with:
+          name: pokeldn-zh-TW-${{ steps.source.outputs.version }}
+          path: dist/
+          if-no-files-found: error
