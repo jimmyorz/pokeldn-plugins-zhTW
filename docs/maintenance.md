@@ -45,9 +45,19 @@
 
 在 `pokeldn-plugins-zhTW` Environment 限制僅允許 `main`，將既有 Ed25519 私鑰的未加密 PKCS#8 PEM 存入 Secret `ZHTW_SIGNING_KEY`，公開指紋存入 Variable `ZHTW_FINGERPRINT`。私鑰僅在簽章步驟使用。缺少設定或指紋不符時停止，不產生新金鑰。
 
-以 `main` 為正式發布分支、`dev` 為翻譯開發分支。檢查更新前先核對兩個分支的差異，避免遺漏待發布修改。工作流程使用 `main` 的腳本、套件及 Sources，只從 `dev` 讀取八個封裝來源檔與 `reference/upstream.json`。上游 commit 須位於 Decryptu/pokeldn 的 main 歷史中。核對執行摘要的兩個分支 Commit，若與審核版本不一致，停止發布並重新確認。
+若 dev 的語言包版本已高於 main 的正式發布版本，後續更新沿用 dev 現有版本號，合併尚未發布的 CHANGELOG 內容，不重複升版。正式發布完成後，下次更新才提高版本號。
 
-若版本與 Sources 相同，僅核對金鑰、既有套件與來源清單，不上傳產物。新版的 Artifact 包含 `packages/` 下的新版套件及 `pokeldn-source.json`。工作流程不會寫回儲存庫。完成第 8、9 步後，將已審核的翻譯、參照、文件與正式產物一併列出發布差異及完整 Commit 訊息。取得確認後才以已審核的 `dev` 為基礎建立發布 Commit，將 `main` 快轉至該 Commit，再同步 `dev`。若分支已變動或無法快轉，先回報，不強制推送。
+以 `main` 為正式發布分支、`dev` 為暫存分支。更新前核對兩個分支的完整差異，包含尚未發布的修改。推送至 `dev` 前一次列出來源與發布兩筆 Commit 的完整標題、內容、修改檔案及必要的文件對照，取得確認後才推送來源。新增修改須重新確認。發布 Commit 使用以下格式（將 `<version>` 代入實際版本）：
+
+```text
+Publish language pack <version>
+
+Add the signed package and update Sources, package metadata and validation results.
+```
+
+在 `dev` 完成翻譯、文件、參照及可事先執行的驗證。將 `docs/validation.md` 正式套件的位元組數、SHA-256 與自動驗證結果分別留為 `{{package_size}}`、`{{package_sha256}}`、`{{package_checks}}`，各一次。其他檢查如實記錄，不沿用舊版結果。發布時只自動新增新版套件、更新 `pokeldn-source.json`、填入上述三處及 `reference/upstream.json` 的 `package_version`、`package_sha256`。
+
+維護者從 `main` 手動執行 **Build Language Pack** 即授權發布已確認的 `dev` 內容。使用 `main` 的腳本與已發布套件，從本次鎖定的 `dev` 讀取八個封裝來源檔與上游參照。上游 commit 須位於 Decryptu/pokeldn 的 main 歷史中。同版本只驗證，不發布。新版通過簽章、安裝、升級及新程序載入檢查後，保留套件和 Sources 的 Artifact。發布工作以完整 `dev` 為基礎建立發布 Commit，將 `main` 和 `dev` 一次快轉到相同版本。任一分支變動、無法快轉或驗證失敗時停止。發布完成後可由 Sources 核對公開下載。
 
 ## 版本保存方式
 

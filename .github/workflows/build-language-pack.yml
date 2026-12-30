@@ -6,9 +6,19 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: language-pack-release
+  cancel-in-progress: false
+
 jobs:
   build:
     if: github.repository == 'jimmyorz/pokeldn-plugins-zhTW' && github.ref == 'refs/heads/main'
+    outputs:
+      dev: ${{ steps.inputs.outputs.dev }}
+      mode: ${{ steps.source.outputs.mode }}
+      version: ${{ steps.source.outputs.version }}
+      artifact: ${{ steps.bundle.outputs.artifact-id }}
+      sha256: ${{ steps.verify.outputs.sha256 }}
     runs-on: ubuntu-latest
     environment: pokeldn-plugins-zhTW
     timeout-minutes: 10
@@ -20,10 +30,16 @@ jobs:
         uses: actions/checkout@v6
         with:
           ref: refs/heads/dev
+          fetch-depth: 0
           path: pending
           persist-credentials: false
       - name: Read only language pack inputs from dev
+        id: inputs
         run: |
+          dev=$(git -C pending rev-parse HEAD)
+          git -C pending merge-base --is-ancestor "$GITHUB_SHA" "$dev"
+          git -C pending diff --exit-code --quiet "$GITHUB_SHA" "$dev" -- packages pokeldn-source.json
+          echo "dev=$dev" >> "$GITHUB_OUTPUT"
           echo "main: $GITHUB_SHA / dev: $(git -C pending rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
           for file in language-pack/{plugin,strings,messages,templates,terms,help}.toml language-pack/{LICENSE,icon.png} reference/upstream.json; do
             test "$(git -C pending ls-tree HEAD -- "$file" | cut -d' ' -f1)" = 100644
@@ -64,10 +80,35 @@ jobs:
       - name: Verify with pokeldn and prepare Sources
         env:
           ZHTW_FINGERPRINT: ${{ vars.ZHTW_FINGERPRINT }}
+        id: verify
         run: python scripts/verify_language_pack.py
       - uses: actions/upload-artifact@v6
+        id: bundle
         if: steps.source.outputs.mode == 'build'
         with:
           name: pokeldn-zh-TW-${{ steps.source.outputs.version }}
           path: dist/
           if-no-files-found: error
+
+  publish:
+    needs: build
+    if: needs.build.outputs.mode == 'build'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v7
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact }}
+          merge-multiple: true
+          path: dist
+      - name: Publish the verified dev revision and synchronize both branches
+        env:
+          DEV_SHA: ${{ needs.build.outputs.dev }}
+          VERSION: ${{ needs.build.outputs.version }}
+          PACKAGE_SHA256: ${{ needs.build.outputs.sha256 }}
+        run: python3 -I scripts/publish_language_pack.py
