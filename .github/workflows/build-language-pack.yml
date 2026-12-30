@@ -16,6 +16,19 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - name: Check out translation sources
+        uses: actions/checkout@v6
+        with:
+          ref: refs/heads/dev
+          path: pending
+          persist-credentials: false
+      - name: Read only language pack inputs from dev
+        run: |
+          echo "main: $GITHUB_SHA / dev: $(git -C pending rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          for file in language-pack/{plugin,strings,messages,templates,terms,help}.toml language-pack/{LICENSE,icon.png} reference/upstream.json; do
+            test "$(git -C pending ls-tree HEAD -- "$file" | cut -d' ' -f1)" = 100644
+            git -C pending show "HEAD:$file" > "$file"
+          done
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -29,9 +42,17 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: Decryptu/pokeldn
-          ref: ${{ steps.source.outputs.commit }}
+          ref: refs/heads/main
+          fetch-depth: 0
           path: upstream
           persist-credentials: false
+      - name: Check that the referenced revision belongs to upstream main
+        working-directory: upstream
+        env:
+          REVISION: ${{ steps.source.outputs.commit }}
+        run: |
+          git merge-base --is-ancestor "$REVISION" HEAD
+          git checkout --detach "$REVISION"
       - name: Pack with the referenced pokeldn revision
         if: steps.source.outputs.mode == 'build'
         run: python upstream/scripts/pack_plugin.py stage -o candidate.pokeplugin

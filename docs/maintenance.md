@@ -37,7 +37,7 @@
    ```
    此工具只在格式變數不符時回傳失敗；仍須檢查列出的缺漏、多餘鍵值及未翻譯說明，並保留變數的格式規格與轉換方式。
 6. 同步中英文參照及文件：根目錄 README 的翻譯對應版本、更新日期、語言包版本、Plugins API、最低版本與下載連結；`docs/translation.md` 的涵蓋數量與來源連結；`CHANGELOG.md` 的中文更新內容。根目錄 README 與 `docs/translation.md` 不放本地測試過程或臨時測試包資訊。下載標籤維持「下載最新 pokeldn 繁體中文（台灣）語言包」，只更新連結中的版本。
-7. 產出新版時，提高 `plugin.toml` 的版本，先同步 `reference/upstream.json` 的上游 commit、Plugins API 與中文雜湊，保留已發布的套件資訊及下載連結。確認來源 Commit 並推送後，從 `main` 手動執行 **Build Language Pack**。工作流程使用指定上游的 `scripts/pack_plugin.py` 封裝，在獨立步驟以既有 Ed25519 私鑰簽章，再由同一上游的套件讀取器驗證。確認包內只有 `plugin.toml`、五個翻譯 TOML、`LICENSE`、`icon.png` 與 `plugin.sig`，共 9 個檔案。八個來源檔案須逐一比對，簽章必須驗證通過，且不得包含說明文件、驗證報告或私鑰。最後同步 `pokeldn-source.json` 的版本、Plugins API、下載 URL、圖示 URL、檔案大小與 SHA-256，並確認圖示網址可正常取得 `icon.png`。
+7. 產出新版時，提高 `plugin.toml` 的版本，先同步 `reference/upstream.json` 的上游 commit、Plugins API 與中文雜湊，在 `dev` 更新新版文件與下載連結，保留 `packages/`、`pokeldn-source.json` 及已發布的套件雜湊與版本。確認來源 Commit 並推送至 `dev` 後，從 `main` 手動執行 **Build Language Pack**。工作流程使用指定上游的 `scripts/pack_plugin.py` 封裝，在獨立步驟以既有 Ed25519 私鑰簽章，再由同一上游的套件讀取器驗證。確認包內只有 `plugin.toml`、五個翻譯 TOML、`LICENSE`、`icon.png` 與 `plugin.sig`，共 9 個檔案。八個來源檔案須逐一比對，簽章必須驗證通過，且不得包含說明文件、驗證報告或私鑰。最後同步 `pokeldn-source.json` 的版本、Plugins API、下載 URL、圖示 URL、檔案大小與 SHA-256，並確認圖示網址可正常取得 `icon.png`。
 8. 每次發布均在隔離資料目錄驗證語言包安裝、選取語言及新程序載入，並確認封裝簽章有效、公開簽章指紋與既有紀錄一致，再針對本次新增或變更的翻譯與功能進行必要抽查。完整 GUI、實際硬體及外部服務測試依本次變更的影響範圍與可操作條件決定；未執行的項目須明確記錄，不得沿用舊版本的通過狀態。將實際檢查結果及限制記錄於 `docs/validation.md`，不寫入根目錄 README 或 `docs/translation.md`。
 9. 最後更新 `reference/upstream.json` 的上游版本、commit、Plugins API、檢查日期、英文 Git blob SHA 與 SHA-256，並從本次檔案重新計算 `chinese_sha256`、`package_sha256`、`package_version` 及字串數量。確認它們與中文對照、封裝檔、來源清單及驗證報告一致。這些資料不會因重新打包而自動更新；即使經使用者同意覆寫相同版本，也必須同步更新。
 
@@ -45,7 +45,9 @@
 
 在 `pokeldn-plugins-zhTW` Environment 限制僅允許 `main`，將既有 Ed25519 私鑰的未加密 PKCS#8 PEM 存入 Secret `ZHTW_SIGNING_KEY`，公開指紋存入 Variable `ZHTW_FINGERPRINT`。私鑰僅在簽章步驟使用。缺少設定或指紋不符時停止，不產生新金鑰。
 
-若版本與 Sources 相同，僅核對金鑰、既有套件與來源清單，不上傳產物。新版的 Artifact 包含 `packages/` 下的新版套件及 `pokeldn-source.json`。工作流程不會寫回儲存庫。完成第 8、9 步後，連同正式下載資訊及驗證結果另行列出發布差異與完整 Commit 訊息，取得確認後才 Commit 及推送。
+以 `main` 為正式發布分支、`dev` 為翻譯開發分支。檢查更新前先核對兩個分支的差異，避免遺漏待發布修改。工作流程使用 `main` 的腳本、套件及 Sources，只從 `dev` 讀取八個封裝來源檔與 `reference/upstream.json`。上游 commit 須位於 Decryptu/pokeldn 的 main 歷史中。核對執行摘要的兩個分支 Commit，若與審核版本不一致，停止發布並重新確認。
+
+若版本與 Sources 相同，僅核對金鑰、既有套件與來源清單，不上傳產物。新版的 Artifact 包含 `packages/` 下的新版套件及 `pokeldn-source.json`。工作流程不會寫回儲存庫。完成第 8、9 步後，將已審核的翻譯、參照、文件與正式產物一併列出發布差異及完整 Commit 訊息。取得確認後才以已審核的 `dev` 為基礎建立發布 Commit，將 `main` 快轉至該 Commit，再同步 `dev`。若分支已變動或無法快轉，先回報，不強制推送。
 
 ## 版本保存方式
 
