@@ -823,6 +823,7 @@
 "failure.baud_switch_failed" = "切換序列通訊速率後，開發板沒有回應。請前往「設定 → 進階設定 → 序列通訊速率」，選擇「自動」或「115200」，再拔下開發板並重新接上。"
 "failure.board_dropped" = "開發板的 USB 連線已中斷。請拔除後重新插入，再重新開始；若持續發生，請換一條線材或改用其他 USB 連接埠。"
 "failure.board_silent" = "開發板沒有回應。請到「開發板」頁面安裝 pokeldn 韌體，或拔除開發板後重新插入。"
+"failure.incomplete_app" = "這台電腦上的部分 pokeldn 檔案遺失或遭到封鎖。請重新下載 pokeldn 並解壓縮所有檔案。若問題再次發生，請檢查防毒軟體的設定。"
 "failure.join_failed" = "開發板無法加入主機的網路。請將開發板靠近主機，再重新開始。"
 "failure.keys_missing" = "你的 prod.keys 缺少 {value0}。請在「設定」中選擇從自己主機匯出的 prod.keys。"
 "failure.ldnd_lost" = "連線期間 ldnd.exe 已停止。請確認網卡仍接在電腦上，並在「外掛」的「無線通訊裝置」中查看輸出。"
