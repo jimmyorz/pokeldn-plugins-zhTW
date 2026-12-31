@@ -4,7 +4,7 @@
 
 `reference/upstream.json` 記錄目前英文基準的來源 commit 與檔案雜湊。`reference/strings.en.toml` 是該 commit 的快照，並不會自動跟隨上游更新。
 
-`language-pack/` 保存可重新打包的完整來源。`reference/strings.zh-TW.toml` 是主字串的備用對照；修改 `language-pack/strings.toml` 時也應同步更新此副本，以免兩份內容分歧。
+`language-pack/` 保存可重新打包的完整來源。`reference/strings.zh-TW.toml` 是主字串的備用對照；修改 `language-pack/strings.toml` 時，必須同步更新此副本。推送至 `dev` 前，確認兩份檔案內容完全一致，且 SHA-256 均符合 `reference/upstream.json` 的 `chinese_sha256`。若不一致，不得進行正式建置與發布。
 
 `docs/validation.md` 記錄目前語言包的檢查結果、檢查範圍與限制。此文件供維護使用，pokeldn 不會讀取，也不應放入 `language-pack/` 或封裝進 `.pokeplugin`。報告只記錄實際執行的檢查，不保留臨時測試包標記，也不沿用舊版本的檢查結果。
 

@@ -66,7 +66,13 @@ def check_archive(path, signed):
 def prepare():
     _, mode = target()
     require(re.fullmatch("[a-f0-9]{40}", REF["commit"]), "Invalid upstream commit")
-    require(digest((SOURCE / "strings.toml").read_bytes()) == REF["chinese_sha256"],
+    strings = (SOURCE / "strings.toml").read_bytes()
+    # Actions checks out dev under pending/ and only copies the package inputs and upstream.json.
+    root = Path("pending") if os.environ.get("GITHUB_ACTIONS") == "true" else Path(".")
+    reference = root / "reference/strings.zh-TW.toml"
+    require(not reference.is_symlink() and reference.is_file() and reference.read_bytes() == strings,
+            "Missing or mismatched reference/strings.zh-TW.toml; sync it with language-pack/strings.toml")
+    require(digest(strings) == REF["chinese_sha256"],
             "Chinese reference hash mismatch")
     stage = Path("stage")
     stage.mkdir()
