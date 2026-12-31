@@ -66,11 +66,15 @@ def publish():
         blob = git("hash-object", "-w", "--stdin", data=data).decode().strip()
         git("update-index", "--add", "--cacheinfo", f"100644,{blob},{path}")
     tree = git("write-tree").decode().strip()
-    message = f"Publish language pack {version}\n\nAdd the signed package and update Sources, package metadata and validation results."
+    # The reviewed dev tip describes the entire pending release.
+    message = git("log", "-1", "--format=%B", dev).decode().rstrip("\n")
+    title, _, body = message.partition("\n\n")
+    check(title == f"Update language pack to {version}" and body.strip(),
+          "Expected a reviewed dev commit message for this version")
     commit = git("-c", "user.name=github-actions[bot]", "-c",
                  "user.email=41898282+github-actions[bot]@users.noreply.github.com",
-                 "commit-tree", tree, "-p", dev, "-m", message).decode().strip()
-    # Both updates are fast-forwards. Explicit leases reject concurrent changes.
+                 "commit-tree", tree, "-p", main, "-m", message).decode().strip()
+    # Only dev is rewritten. Both leases protect against concurrent changes.
     git("push", "--atomic", f"--force-with-lease=refs/heads/main:{main}",
         f"--force-with-lease=refs/heads/dev:{dev}", "origin",
         f"{commit}:refs/heads/main", f"{commit}:refs/heads/dev")

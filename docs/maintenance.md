@@ -47,17 +47,11 @@
 
 若 dev 的語言包版本已高於 main 的正式發布版本，後續更新沿用 dev 現有版本號，合併尚未發布的 CHANGELOG 內容，不重複升版。正式發布完成後，下次更新才提高版本號。
 
-以 `main` 為正式發布分支、`dev` 為暫存分支。更新前核對兩個分支的完整差異，包含尚未發布的修改。推送至 `dev` 前一次列出來源與發布兩筆 Commit 的完整標題、內容、修改檔案及必要的文件對照，取得確認後才推送來源。新增修改須重新確認。發布 Commit 使用以下格式（將 `<version>` 代入實際版本）：
-
-```text
-Publish language pack <version>
-
-Add the signed package and update Sources, package metadata and validation results.
-```
+以 `main` 為正式發布分支、`dev` 為暫存分支。更新前核對兩個分支的完整差異，包含尚未發布的修改。推送至 `dev` 前列出修改檔案、具體變更、必要的文件對照及一組完整 Commit 標題與內容，取得確認後才推送。新增修改須重新確認。暫存與正式發布共用同一組訊息。每次暫存的標題固定為 `Update language pack to <version>`（代入實際版本），內文須概括本版所有尚未發布的變更。發布時直接沿用本次鎖定的 `dev` 最新 Commit 訊息，標題與版本不符或缺少內文時停止。
 
 在 `dev` 完成翻譯、文件、參照及可事先執行的驗證。將 `docs/validation.md` 正式套件的位元組數、SHA-256 與自動驗證結果分別留為 `{{package_size}}`、`{{package_sha256}}`、`{{package_checks}}`，各一次。其他檢查如實記錄，不沿用舊版結果。發布時只自動新增新版套件、更新 `pokeldn-source.json`、填入上述三處及 `reference/upstream.json` 的 `package_version`、`package_sha256`。
 
-維護者從 `main` 手動執行 **Build Language Pack** 即授權發布已確認的 `dev` 內容。使用 `main` 的腳本與已發布套件，從本次鎖定的 `dev` 讀取八個封裝來源檔與上游參照。上游 commit 須位於 Decryptu/pokeldn 的 main 歷史中。同版本只驗證，不發布。新版通過簽章、安裝、升級及新程序載入檢查後，保留套件和 Sources 的 Artifact。發布工作以完整 `dev` 為基礎建立發布 Commit，將 `main` 和 `dev` 一次快轉到相同版本。任一分支變動、無法快轉或驗證失敗時停止。發布完成後可由 Sources 核對公開下載。
+維護者從 `main` 手動執行 **Build Language Pack** 即授權發布已確認的 `dev` 內容。使用 `main` 的腳本與已發布套件，從本次鎖定的 `dev` 讀取八個封裝來源檔與上游參照。上游 commit 須位於 Decryptu/pokeldn 的 main 歷史中。同版本只驗證，不發布。新版通過簽章、安裝、升級及新程序載入檢查後，保留套件和 Sources 的 Artifact。發布時將完整 `dev` 內容和正式產物合併為一筆 Commit（Squash），僅以原 `main` 為父提交。以原子推送快轉 `main` 並透過 `--force-with-lease` 將 `dev` 重設至同一筆 Commit，兩個分支的歷史都不保留本版暫存 Commit。若分支變動、驗證失敗或分支規則禁止重設 `dev`，兩邊都不更新。發布完成後可由 Sources 核對公開下載。
 
 ## 版本保存方式
 
